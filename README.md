@@ -50,15 +50,13 @@ The entire list can be found on our [wiki](https://github.com/brianc/node-postgr
 
 ## Support
 
-node-postgres is free software. If you encounter a bug with the library please open an issue on the [GitHub repo](https://github.com/brianc/node-postgres). If you have questions unanswered by the documentation please open an issue pointing out how the documentation was unclear & I will do my best to make it better!
+node-postgres is free software.
 
 When you open an issue please provide:
 
 - version of Node
 - version of Postgres
 - smallest possible snippet of code to reproduce the problem
-
-You can also follow me [@briancarlson](https://twitter.com/briancarlson) if that's your thing. I try to always announce noteworthy changes & developments with node-postgres on Twitter.
 
 ## Sponsorship :two_hearts:
 
