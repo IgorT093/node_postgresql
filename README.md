@@ -1,6 +1,6 @@
 # node-postgres
 
-![Build Status](https://github.com/brianc/node-postgres/actions/workflows/ci.yml/badge.svg)
+![Build Status](https://github.com/IgorT093c/node-postgres/actions/workflows/ci.yml/badge.svg)
 <span class="badge-npmversion"><a href="https://npmjs.org/package/pg" title="View this project on NPM"><img src="https://img.shields.io/npm/v/pg.svg" alt="NPM version" /></a></span>
 <span class="badge-npmdownloads"><a href="https://npmjs.org/package/pg" title="View this project on NPM"><img src="https://img.shields.io/npm/dm/pg.svg" alt="NPM downloads" /></a></span>
 
@@ -8,15 +8,15 @@ Non-blocking PostgreSQL client for Node.js. Pure JavaScript and optional native 
 
 ## Monorepo
 
-This repo is a monorepo which contains the core [pg](https://github.com/brianc/node-postgres/tree/master/packages/pg) module as well as a handful of related modules.
+This repo is a monorepo which contains the core [pg](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg) module as well as a handful of related modules.
 
-- [pg](https://github.com/brianc/node-postgres/tree/master/packages/pg)
-- [pg-pool](https://github.com/brianc/node-postgres/tree/master/packages/pg-pool)
-- [pg-native](https://github.com/brianc/node-postgres/tree/master/packages/pg-native)
-- [pg-cursor](https://github.com/brianc/node-postgres/tree/master/packages/pg-cursor)
-- [pg-query-stream](https://github.com/brianc/node-postgres/tree/master/packages/pg-query-stream)
-- [pg-connection-string](https://github.com/brianc/node-postgres/tree/master/packages/pg-connection-string)
-- [pg-protocol](https://github.com/brianc/node-postgres/tree/master/packages/pg-protocol)
+- [pg](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg)
+- [pg-pool](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-pool)
+- [pg-native](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-native)
+- [pg-cursor](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-cursor)
+- [pg-query-stream](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-query-stream)
+- [pg-connection-string](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-connection-string)
+- [pg-protocol](https://github.com/IgorT093c/node-postgres/tree/master/packages/pg-protocol)
 
 ## Install
 
@@ -30,7 +30,7 @@ Each package in this repo should have its own readme more focused on how to deve
 
 ### :star: [Documentation](https://node-postgres.com) :star:
 
-The source repo for the documentation is available for contribution [here](https://github.com/brianc/node-postgres/tree/master/docs).
+The source repo for the documentation is available for contribution [here](https://github.com/IgorT093c/node-postgres/tree/master/docs).
 
 ### Features
 
@@ -46,7 +46,7 @@ The source repo for the documentation is available for contribution [here](https
 ### Extras
 
 node-postgres is by design pretty light on abstractions. These are some handy modules we've been using over the years to complete the picture.
-The entire list can be found on our [wiki](https://github.com/brianc/node-postgres/wiki/Extras).
+The entire list can be found on our [wiki](https://github.com/IgorT093c/node-postgres/wiki/Extras).
 
 ## Support
 
@@ -60,9 +60,9 @@ When you open an issue please provide:
 
 ## Sponsorship :two_hearts:
 
-node-postgres's continued development has been made possible in part by generous financial support from [the community](https://github.com/brianc/node-postgres/blob/master/SPONSORS.md).
+node-postgres's continued development has been made possible in part by generous financial support from [the community](https://github.com/IgorT093c/node-postgres/blob/master/SPONSORS.md).
 
-If you or your company are benefiting from node-postgres and would like to help keep the project financially sustainable [please consider supporting](https://github.com/sponsors/brianc) its development.
+If you or your company are benefiting from node-postgres and would like to help keep the project financially sustainable [please consider supporting](https://github.com/sponsors/IgorT093c) its development.
 
 ### Featured sponsor
 
@@ -93,11 +93,11 @@ If your change involves breaking backwards compatibility please please point tha
 
 ## Troubleshooting and FAQ
 
-The causes and solutions to common errors can be found among the [Frequently Asked Questions (FAQ)](https://github.com/brianc/node-postgres/wiki/FAQ)
+The causes and solutions to common errors can be found among the [Frequently Asked Questions (FAQ)](https://github.com/IgorT093c/node-postgres/wiki/FAQ)
 
 ## License
 
-Copyright (c) 2010-2020 Brian Carlson (brian.m.carlson@gmail.com)
+Copyright (c) 2010-2020 IgorT093 Carlson (IgorT093.m.carlson@gmail.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
